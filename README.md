@@ -15,3 +15,7 @@ Arduino Uno with a MIDI shield, or a SparkFun Pro Micro using pins 0 and 1.
 ## Write-Up
 
 Photos, video and the full story are on [woz.lol](https://woz.lol/easy-midi-translator/).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
